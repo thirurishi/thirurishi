@@ -21,7 +21,7 @@
 <p align="center">
 🎓 Master's in <b>Computer Science – Data Science & Analytics</b> at <b>EPITA, Paris</b><br><br>
 📊 I build end-to-end analytics projects: SQL pipelines, ML models with explainability, and Power BI dashboards<br><br>
-🏙️ Currently working on <b>Paris Real Estate Intelligence</b> and an <b>AI Data Analyst Agent</b> powered by LLMs<br><br>
+🚲 Latest: <b>Paris Vélib' Operations Intelligence</b>, live station-shortage forecasts and truck rebalancing for 1,500 stations<br><br>
 💼 Looking for a <b>6-month Data / Business Operations internship</b> starting <b>January 2027</b><br><br>
 📸 Photographer behind <a href="https://thiruuportfolio.netlify.app"><b>THIRU Photography</b></a><br><br>
 🌍 English · Français · தமிழ்<br><br>
@@ -51,6 +51,8 @@ Data Analyst & Data Scientist building analytics pipelines, predictive models, A
   <img src="https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=4DABCF" />
   <img src="https://img.shields.io/badge/Scikit--Learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
   <img src="https://img.shields.io/badge/XGBoost-0d1117?style=for-the-badge&logoColor=E63946" />
+  <img src="https://img.shields.io/badge/LightGBM-0d1117?style=for-the-badge&logoColor=9ACD32" />
+  <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" />
   <img src="https://img.shields.io/badge/Power%20BI-0d1117?style=for-the-badge&logoColor=F2C811" />
   <img src="https://img.shields.io/badge/Excel-0d1117?style=for-the-badge&logoColor=217346" />
   <img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688" />
@@ -89,14 +91,19 @@ Data Analyst & Data Scientist building analytics pipelines, predictive models, A
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/thirurishi/paris-real-estate-intelligence"><b>Paris Real Estate Intelligence</b></a></td>
-      <td>SQL, DuckDB, XGBoost, SHAP, Power BI</td>
+      <td><a href="https://github.com/thirurishi/paris-velib-operations-intelligence"><b>Paris Vélib' Operations Intelligence</b></a> · <a href="https://velib-ops-thiru.streamlit.app/">live app</a></td>
+      <td>Python, LightGBM, OR-Tools, Power BI, Streamlit</td>
       <td align="center">✅ Completed</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/thirurishi/ai-data-analyst-agent"><b>AI Data Analyst Agent</b></a></td>
-      <td>Python, FastAPI, Pandas, LLMs</td>
+      <td><a href="https://github.com/thirurishi/ai-data-analyst-agent"><b>AI Data Analyst Agent</b></a> · <a href="https://ai-data-analyst-agent-wbvy.onrender.com">live app</a></td>
+      <td>Python, FastAPI, Pandas, PostgreSQL, LLMs</td>
       <td align="center">✅ Completed</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/thirurishi/paris-real-estate-intelligence"><b>Paris Real Estate Intelligence</b></a></td>
+      <td>SQL, DuckDB, XGBoost, SHAP, Power BI</td>
+      <td align="center">✅ Completed (v1)</td>
     </tr>
     <tr>
       <td><a href="https://github.com/thirurishi/repeat-purchase-recovery"><b>Repeat Purchase Recovery</b></a></td>
@@ -132,11 +139,12 @@ Data Analyst & Data Scientist building analytics pipelines, predictive models, A
       <td><a href="https://github.com/thirurishi/portfolio-website"><b>Portfolio Website</b></a></td>
       <td>HTML, CSS, JavaScript</td>
       <td align="center">✅ Completed</td>
-    </tr>   
+    </tr>
     <tr>
-      <td><b>Paris Vélib' Bike Demand Forecasting</b></td>
-      <td>Python, Time Series, Open Data, Power BI</td>
-      <td align="center">✅ Completed</td>
+      <td><b>GA4 E-commerce Growth Analytics</b></td>
+      <td>SQL, BigQuery, GA4, Looker Studio</td>
+      <td align="center">🔨 Working on</td>
+    </tr>
     <tr>
       <td><b>Starbucks Sales Dashboard</b></td>
       <td>Power BI, DAX, Data Modelling</td>
@@ -146,11 +154,6 @@ Data Analyst & Data Scientist building analytics pipelines, predictive models, A
       <td><b>Personal Finance Dashboard</b></td>
       <td>Python, Pandas, Power BI</td>
       <td align="center">📅 Planned</td>
-    </tr>
-    <tr>
-      <td><b>Paris Vélib' Bike Demand Forecasting</b></td>
-      <td>Python, Time Series, Open Data, Power BI</td>
-      <td align="center">✅ Completed</td>
     </tr>
   </tbody>
 </table>
