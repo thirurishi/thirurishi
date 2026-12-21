@@ -91,12 +91,12 @@ Data Analyst & Data Scientist building analytics pipelines, predictive models, A
     <tr>
       <td><a href="https://github.com/thirurishi/paris-real-estate-intelligence"><b>Paris Real Estate Intelligence</b></a></td>
       <td>SQL, DuckDB, XGBoost, SHAP, Power BI</td>
-      <td align="center">🔥 Working on</td>
+      <td align="center">✅ Completed</td>
     </tr>
     <tr>
       <td><a href="https://github.com/thirurishi/ai-data-analyst-agent"><b>AI Data Analyst Agent</b></a></td>
       <td>Python, FastAPI, Pandas, LLMs</td>
-      <td align="center">🔥 Working on</td>
+      <td align="center">✅ Completed</td>
     </tr>
     <tr>
       <td><a href="https://github.com/thirurishi/repeat-purchase-recovery"><b>Repeat Purchase Recovery</b></a></td>
@@ -132,7 +132,11 @@ Data Analyst & Data Scientist building analytics pipelines, predictive models, A
       <td><a href="https://github.com/thirurishi/portfolio-website"><b>Portfolio Website</b></a></td>
       <td>HTML, CSS, JavaScript</td>
       <td align="center">✅ Completed</td>
-    </tr>
+    </tr>   
+    <tr>
+      <td><b>Paris Vélib' Bike Demand Forecasting</b></td>
+      <td>Python, Time Series, Open Data, Power BI</td>
+      <td align="center">✅ Completed</td>
     <tr>
       <td><b>Starbucks Sales Dashboard</b></td>
       <td>Power BI, DAX, Data Modelling</td>
@@ -146,7 +150,7 @@ Data Analyst & Data Scientist building analytics pipelines, predictive models, A
     <tr>
       <td><b>Paris Vélib' Bike Demand Forecasting</b></td>
       <td>Python, Time Series, Open Data, Power BI</td>
-      <td align="center">📅 Planned</td>
+      <td align="center">✅ Completed</td>
     </tr>
   </tbody>
 </table>
